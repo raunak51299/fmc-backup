@@ -24,7 +24,7 @@ import fsp from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const BASE = 'https://fmc.freethinkel.dev';
+const BASE = 'https://fmc.tools/';
 const SOURCES = {
   list: '/api/collections/watchfaces/records',
   file: (id, filename) => `${BASE}/api/files/watchfaces/${id}/${encodeURIComponent(filename)}`,
