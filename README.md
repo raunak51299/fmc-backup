@@ -1,7 +1,7 @@
 # FMC skin collection
 
 Watchfaces ("skins") for the **CMF Watch Pro 2 / Pro 3**, automatically mirrored
-from <https://fmc.freethinkel.dev/>.
+from <https://fmc.tools/>.
 
 ```
 skins/      <name>-<id>.bin   flashable watchface files

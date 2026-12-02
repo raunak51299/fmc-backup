@@ -2,7 +2,7 @@
 /**
  * fmc skin syncer
  * ===============
- * Downloads every published watchface ("skin") from https://fmc.freethinkel.dev/
+ * Downloads every published watchface ("skin") from https://fmc.tools/
  * — which is backed by a PocketBase API at the same origin — into this folder:
  *
  *   fmc/skins/<name>-<id>.bin        the flashable watchface file
